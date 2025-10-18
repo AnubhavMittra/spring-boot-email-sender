@@ -1,3 +1,4 @@
 # spring-boot-email-sender
 
-This is a demo application to showcase email sending functionalities in spring boot.
+This demo application illustrates the implementation of email-sending functionality.
+
